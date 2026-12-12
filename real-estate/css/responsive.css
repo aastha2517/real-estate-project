@@ -1,0 +1,6 @@
+/* SMALL SCREEN STYLES (phones) */
+@media (max-width: 576px) {
+  .hero { padding: 2rem 0; }
+  .hero h1 { font-size: 2rem; }
+  .broker-band { padding: 1.25rem; }
+}

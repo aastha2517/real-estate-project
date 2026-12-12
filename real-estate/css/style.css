@@ -1,0 +1,33 @@
+/* MAIN STYLES. Change the colors here. TODO: CHANGE HERE LATER */
+:root { --navy: #0b2545; --teal: #0f766e; --light: #f2f4f7; }
+
+body { background: var(--light); }
+h1, h2, h3 { color: var(--navy); }
+h3 { font-size: 1.2rem; }
+
+/* Navbar and footer */
+.bg-navy { background: var(--navy); color: white; }
+
+/* Teal buttons */
+.btn-teal { background: var(--teal); color: white; }
+.btn-teal:hover { background: #0b5c56; color: white; }
+.btn-outline-teal { border: 1px solid var(--teal); color: var(--teal); }
+.btn-check:checked + .btn-outline-teal { background: var(--teal); color: white; }
+
+/* Hero and search */
+.hero { background: var(--navy); color: white; padding: 4rem 0; }
+.hero h1 { color: white; font-size: 3rem; font-weight: 700; }
+.search-box { background: white; color: var(--navy); padding: 1.5rem; border-radius: 12px; max-width: 640px; }
+.suggestions { max-height: 220px; overflow-y: auto; }
+
+/* Property cards */
+.property-card img { height: 200px; object-fit: cover; }
+.price { color: var(--navy); font-size: 1.4rem; font-weight: 700; }
+
+/* Home sections */
+.step { background: white; padding: 1.25rem; border-top: 4px solid var(--teal); height: 100%; }
+.broker-band { background: white; padding: 2rem; border-left: 8px solid var(--teal); }
+
+/* Details page photos */
+.gallery-image { height: min(420px, 60vw); object-fit: cover; }
+.btn-outline-teal.active { background: var(--teal); color: white; }

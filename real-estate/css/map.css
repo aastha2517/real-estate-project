@@ -1,0 +1,2 @@
+.live-map { height: 420px; border-radius: 12px; z-index: 0; }
+@media (min-width: 992px) { .with-map #resultList > div { width: 50%; } }
